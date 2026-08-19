@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
-</head>
+<meta name="theme-color" content="#08090b"><link rel="preload" as="image" href="images/scooty-final.webp"></head>
 <body>
 <div class="cursor-glow"></div>
 <aside class="sidebar">
@@ -24,7 +24,7 @@
 <header class="topbar"><div></div><a class="available" href="mailto:kushthebuilder@gmail.com"><i></i>Available for work</a></header>
 <main>
 <section id="home" class="hero">
-  <img src="images/scooty-final.png" alt="Futuristic flying scooty render">
+  <img fetchpriority="high" decoding="async" src="images/scooty-final.webp" alt="Futuristic flying scooty render">
   <div class="hero-overlay"></div><div class="hero-grid"></div>
   <div class="hero-copy">
     <div class="eyebrow"><span>3D ARTIST</span><i></i><span>GAME ART · ASSET CREATION</span></div>
@@ -46,7 +46,7 @@
       <p>My goal is to grow as a 3D Game Artist, contribute to a creative studio, and create high-quality assets that bring ideas to life.</p>
       <a class="text-link" href="#contact">Work with me <span>↗</span></a>
     </div>
-    <div class="about-visual"><img src="images/about-workspace.jpg" alt="3D artist working at a PC in an RGB-lit creative workspace"><div class="visual-tag">CREATIVE WORKSPACE / 3D ART</div><div class="visual-glow"></div></div>
+    <div class="about-visual"><img loading="lazy" decoding="async" src="images/about-workspace.webp" alt="3D artist working at a PC in an RGB-lit creative workspace"><div class="visual-tag">CREATIVE WORKSPACE / 3D ART</div><div class="visual-glow"></div></div>
   </div>
 </section>
 
@@ -54,10 +54,10 @@
   <div class="section-head"><span>02 / SKILLS</span><b>02</b></div>
   <div class="skills-title"><div><div class="kicker">TOOLS I USE</div><h2>Built around a <em>3D workflow.</em></h2></div><p>Software I use across modeling, sculpting, texturing, presentation and real-time animation.</p></div>
   <div class="skills">
-    <article><div class="tool-icon"><img src="images/logos/blender.png" alt="Blender logo"></div><div class="tool-no">01</div><h3>Blender</h3><p>Modeling · Sculpting · Texturing · Lighting · Rendering</p></article>
-    <article><div class="tool-icon"><img src="images/logos/zbrush.png" alt="ZBrush logo"></div><div class="tool-no">02</div><h3>ZBrush</h3><p>High-poly sculpting · Detailed modeling</p></article>
-    <article><div class="tool-icon"><img src="images/logos/substance-painter.png" alt="Substance 3D Painter logo"></div><div class="tool-no">03</div><h3>Substance 3D Painter</h3><p>Texturing · Materials · Surface details</p></article>
-    <article><div class="tool-icon"><img src="images/logos/unreal-engine.png" alt="Unreal Engine logo"></div><div class="tool-no">04</div><h3>Unreal Engine</h3><p>Real-time camera movement · Vehicle animation</p></article>
+    <article><div class="tool-icon"><img loading="lazy" decoding="async" src="images/logos/blender.png" alt="Blender logo"></div><div class="tool-no">01</div><h3>Blender</h3><p>Modeling · Sculpting · Texturing · Lighting · Rendering</p></article>
+    <article><div class="tool-icon"><img loading="lazy" decoding="async" src="images/logos/zbrush.png" alt="ZBrush logo"></div><div class="tool-no">02</div><h3>ZBrush</h3><p>High-poly sculpting · Detailed modeling</p></article>
+    <article><div class="tool-icon"><img loading="lazy" decoding="async" src="images/logos/substance-painter.png" alt="Substance 3D Painter logo"></div><div class="tool-no">03</div><h3>Substance 3D Painter</h3><p>Texturing · Materials · Surface details</p></article>
+    <article><div class="tool-icon"><img loading="lazy" decoding="async" src="images/logos/unreal-engine.png" alt="Unreal Engine logo"></div><div class="tool-no">04</div><h3>Unreal Engine</h3><p>Real-time camera movement · Vehicle animation</p></article>
   </div>
 </section>
 
@@ -65,12 +65,12 @@
   <div class="section-head"><span>03 / SELECTED WORK</span><b>03</b></div>
   <div class="work-title"><div><div class="kicker">MY WORK</div><h2>Selected <em>projects.</em></h2></div><p>Open a project to see the work, process and software used.</p></div>
   <div class="projects">
-    <button class="project papad" data-project="papad"><video src="videos/papad.mp4" autoplay muted loop playsinline></video><div class="project-shade"></div><div class="pinfo"><small>01 / 3D ADVERTISEMENT</small><h3>PAPAD</h3><span>Open project ↗</span></div></button>
-    <button class="project scooty" data-project="scooty"><img src="images/scooty-final.png" alt="Futuristic flying scooty"><div class="project-shade"></div><div class="pinfo"><small>02 / 3D ENVIRONMENT</small><h3>SCOOTY</h3><span>Open project ↗</span></div></button>
-    <button class="project ramen" data-project="ramen"><img src="images/ramen-final.png" alt="TG-Ramen low poly"><div class="project-shade"></div><div class="pinfo"><small>03 / LOW-POLY</small><h3>TG-RAMEN</h3><span>Open project ↗</span></div></button>
-    <button class="project dog" data-project="dog"><img src="images/dog-pack.png" alt="Dog food pack"><div class="project-shade"></div><div class="pinfo"><small>04 / 3D ADVERTISEMENT</small><h3>DOG FOOD PACK</h3><span>Open project ↗</span></div></button>
-    <button class="project car" data-project="car"><video src="videos/car-unreal.mp4" muted loop playsinline></video><div class="project-shade"></div><div class="pinfo"><small>05 / UNREAL ENGINE</small><h3>CAR MOTION</h3><span>Open project ↗</span></div></button>
-    <button class="project donut" data-project="donut"><img src="images/donut.png" alt="Donut study"><div class="project-shade"></div><div class="pinfo"><small>06 / 3D STUDY</small><h3>DONUT</h3><span>Open project ↗</span></div></button>
+    <button class="project papad" data-project="papad"><video src="videos/papad-web.mp4" autoplay muted loop playsinline></video><div class="project-shade"></div><div class="pinfo"><small>01 / 3D ADVERTISEMENT</small><h3>PAPAD</h3><span>Open project ↗</span></div></button>
+    <button class="project scooty" data-project="scooty"><img loading="lazy" decoding="async" src="images/scooty-final.webp" alt="Futuristic flying scooty"><div class="project-shade"></div><div class="pinfo"><small>02 / 3D ENVIRONMENT</small><h3>SCOOTY</h3><span>Open project ↗</span></div></button>
+    <button class="project ramen" data-project="ramen"><img loading="lazy" decoding="async" src="images/ramen-final.webp" alt="TG-Ramen low poly"><div class="project-shade"></div><div class="pinfo"><small>03 / LOW-POLY</small><h3>TG-RAMEN</h3><span>Open project ↗</span></div></button>
+    <button class="project dog" data-project="dog"><img loading="lazy" decoding="async" src="images/dog-pack.webp" alt="Dog food pack"><div class="project-shade"></div><div class="pinfo"><small>04 / 3D ADVERTISEMENT</small><h3>DOG FOOD PACK</h3><span>Open project ↗</span></div></button>
+    <button class="project car" data-project="car"><video src="videos/car-unreal-web.mp4" muted loop playsinline></video><div class="project-shade"></div><div class="pinfo"><small>05 / UNREAL ENGINE</small><h3>CAR MOTION</h3><span>Open project ↗</span></div></button>
+    <button class="project donut" data-project="donut"><img loading="lazy" decoding="async" src="images/donut.webp" alt="Donut study"><div class="project-shade"></div><div class="pinfo"><small>06 / 3D STUDY</small><h3>DONUT</h3><span>Open project ↗</span></div></button>
   </div>
 </section>
 
